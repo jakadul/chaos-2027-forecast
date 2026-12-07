@@ -9,9 +9,10 @@ MAX_CHARS = 140
 DEFAULT_OUT_DIR = "/output"
 ENTRY_FILENAME = "entry.txt"
 
+# Single-scene 2027 credit crisis forecast (123 chars).
 FORECAST_LINE = (
-    'In October 2027\'s crisis, ATMs cap you at $40, mortgages hit 11%, '
-    'and the grocer taps a chalkboard price: "Pay now\u2014it goes up at noon."'
+    'In 2027\'s credit crisis, a baker tapes a $1,400 COD flour bill '
+    'over an empty bread shelf: "The ovens work. Credit doesn\'t."'
 )
 
 
